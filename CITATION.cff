@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this research-data release."
+title: "STA — Research release"
+type: dataset
+authors:
+  - family-names: Geßner
+    given-names: Janine
+    orcid: "https://orcid.org/0009-0000-0017-552X"
+version: 0.1.0
+date-released: 2026-12-15
+repository-code: "https://github.com/aethhar/sta-research-release"
